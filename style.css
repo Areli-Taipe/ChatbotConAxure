@@ -1,0 +1,396 @@
+/* === Estilos generales === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+/* === Header y Carrusel === */
+header {
+  position: relative;
+  width: 100vw;
+  height: 60vh;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.carousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.carousel img.active {
+  opacity: 1;
+}
+
+.header-content {
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 40px;
+  border-radius: 12px;
+  display: inline-block;
+  width: auto;
+}
+    /* === Barra de navegación === */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #0a1a2f;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav .logo img {
+      height: 45px;
+    }
+
+    nav .logo h1 {
+      color: #00d4ff;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00d4ff;
+    }
+
+    /* === Menú responsive === */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background-color: #fff;
+      margin: 4px 0;
+      transition: 0.4s;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        width: 100%;
+        background-color: #0a1a2f;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* === Carrusel === */
+    .carousel {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .carousel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .carousel img.active {
+      opacity: 1;
+    }
+
+    .header-content {
+      position: relative;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .header-content h2 {
+      font-size: 48px;
+      color: #00d4ff;
+      margin-bottom: 10px;
+    }
+
+    .header-content p {
+      font-size: 18px;
+      color: #fff;
+    }
+
+    /* === Secciones === */
+    section {
+      padding: 80px 10%;
+      background-color: #fff;
+    }
+
+    section:nth-child(even) {
+      background-color: #eef2f5;
+    }
+
+    h3.section-title {
+      font-size: 28px;
+      color: #0a1a2f;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* === Sección Nosotros === */
+.nosotros-section {
+  background-color: #eef2f5;
+  padding: 80px 10%;
+}
+
+.nosotros-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.nosotros-text {
+  flex: 1 1 500px;
+  text-align: justify;
+}
+
+.nosotros-text p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.nosotros-img {
+  flex: 1 1 55%;
+  text-align: center;
+}
+
+.nosotros-img img {
+  width: 80%;
+  max-width: 650px;
+  margin: 10px 5px -100px 5px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .nosotros-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nosotros-text, .nosotros-img {
+    flex: 1 1 100%;
+  }
+
+  .nosotros-img img {
+    max-width: 90%;
+  }
+}
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-card h4 {
+      margin-top: 10px;
+      color: #0a1a2f;
+    }
+
+    /* === Footer con Contacto === */
+.footer {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+  padding: 60px 10% 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1 1 30%;
+}
+
+.footer-about h3 {
+  font-size: 24px;
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00aaff;
+}
+
+/* Formulario de contacto */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #0088cc;
+}
+
+/* Línea inferior */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-about,
+  .footer-links,
+  .footer-contact {
+    flex: 1 1 100%;
+  }
+}

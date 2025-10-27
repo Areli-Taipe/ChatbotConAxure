@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InnovVentas - Soluciones Tecnológicas</title>
+  
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2025/10/24/15/20251024153458-HTK6QTMK.js" defer></script>
+    
+      <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- === Navegación === -->
+  <nav>
+    <div class="logo">
+      <img src="img/logo.jpg" alt="Logo InnovVentas" />
+      <h1>InnovVentas</h1>
+    </div>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="menu-toggle" id="menu-toggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <!-- === Header con carrusel === -->
+  <header id="inicio">
+    <div class="carousel">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="active" alt="Tecnología 1">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Tecnología 2">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Tecnología 3">
+      <img src="img/fondo4.webp" alt="Tecnología 4">
+      <img src="img/fondo5.webp" alt="Tecnología 5">
+    </div>
+    <div class="header-content">
+      <h2>InnovVentas</h2>
+      <p>Innovando tu experiencia de compra con tecnología e inteligencia artificial</p>
+    </div>
+  </header>
+
+  <!-- === Sección Nosotros === -->
+<section id="nosotros" class="nosotros-section">
+  <div class="nosotros-container">
+    <div class="nosotros-text">
+      <h3 class="section-title">Nosotros</h3>
+      <p>
+        En <strong>InnovVentas</strong> somos una empresa especializada en la comercialización de productos tecnológicos, comprometida con brindar soluciones innovadoras que mejoren la experiencia del cliente en el entorno digital. 
+        Nuestro objetivo es conectar la tecnología con las necesidades de las personas, ofreciendo asesoría, productos de calidad y soporte eficiente para impulsar el crecimiento de nuestros clientes.
+      </p>
+    </div>
+    <div class="nosotros-img">
+      <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="InnovVentas Empresa" />
+    </div>
+  </div>
+</section>
+
+  <!-- === Sección Productos === -->
+  <section id="productos">
+    <h3 class="section-title">Nuestros Productos</h3>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Laptop">
+        <h4>Laptops de última generación</h4>
+      </div>
+      <div class="product-card">
+        <img src="img/TelefonosInteligentesTabletas.jpg" alt="Smartphone">
+        <h4>Telefonos inteligentes y tabletas</h4>
+      </div>
+      <div class="product-card">
+        <img src="img/smartHome.webp" alt="Smartphone">
+        <h4>Smart Home</h4>
+      </div>
+      <div class="product-card">
+        <img src="img/componentesYhardware.png" alt="Smartphone">
+        <h4>Componentes y hardware</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- === Footer con Contacto === -->
+<footer id="contacto" class="footer">
+  <div class="footer-container">
+    
+    <!-- Columna 1: Información de la empresa -->
+    <div class="footer-about">
+      <h3>InnovVentas</h3>
+      <p>
+        Somos una empresa dedicada a la comercialización de productos tecnológicos, 
+        brindando soluciones innovadoras y soporte de calidad para todos nuestros clientes.
+      </p>
+    </div>
+
+    <!-- Columna 2: Enlaces rápidos -->
+    <div class="footer-links">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <!-- Columna 3: Formulario de contacto -->
+    <div class="footer-contact">
+      <h4>Contáctanos</h4>
+      <form class="contact-form">
+        <input type="text" placeholder="Nombre" required />
+        <input type="email" placeholder="Correo electrónico" required />
+        <textarea placeholder="Mensaje" rows="3" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Línea inferior del footer -->
+  <div class="footer-bottom">
+    <p>© 2025 InnovVentas. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+  <!-- === JavaScript === -->
+  <script>
+    // Carrusel automático
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel img');
+
+    function changeSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(changeSlide, 4000);
+
+    // Menú responsive
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.querySelector('nav ul');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
